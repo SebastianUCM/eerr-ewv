@@ -16723,8 +16723,25 @@
         "NormaIFRS": "S",
         "NormaTrib": "S",
         "TotalDebe": 11402237.0,
-        "TotalHaber": 841525.0,
-        "SaldoNeto": -10560712.0,
+        "TotalHaber": 11402237.0,
+        "SaldoNeto": 0.0,
+        "MesAbreviado": null
+    },
+    {
+        "Empresa": "WCORP1",
+        "Anio": "2026",
+        "Mes": "11",
+        "CodigoCentroCosto": "000",
+        "CentroCosto": "Sin Centro de Costo",
+        "Categoria": "otros_resultados",
+        "Subitem": "sin_subitem",
+        "CodigoCuenta": "1-1-70-01-020",
+        "NombreCuenta": "REMANENTE CR FISCAL",
+        "NormaIFRS": "S",
+        "NormaTrib": "S",
+        "TotalDebe": 10659082.0,
+        "TotalHaber": 0.0,
+        "SaldoNeto": -10659082.0,
         "MesAbreviado": null
     },
     {
@@ -17131,8 +17148,8 @@
         "NormaIFRS": "S",
         "NormaTrib": "S",
         "TotalDebe": 217520061.0,
-        "TotalHaber": 190049141.0,
-        "SaldoNeto": -27470920.0,
+        "TotalHaber": 190174215.0,
+        "SaldoNeto": -27345846.0,
         "MesAbreviado": null
     },
     {
@@ -17147,9 +17164,9 @@
         "NombreCuenta": "CUENTAS POR PAGAR/COBRAR CAFETERIA FRANCHESCA CARRASCO      ",
         "NormaIFRS": "S",
         "NormaTrib": "S",
-        "TotalDebe": 1498550.0,
-        "TotalHaber": 24430300.0,
-        "SaldoNeto": 22931750.0,
+        "TotalDebe": 118550.0,
+        "TotalHaber": 25810300.0,
+        "SaldoNeto": 25691750.0,
         "MesAbreviado": null
     },
     {
@@ -17844,9 +17861,9 @@
         "NombreCuenta": "PROYECTO GIMNASIO LINARES                                   ",
         "NormaIFRS": "S",
         "NormaTrib": "S",
-        "TotalDebe": 0.0,
-        "TotalHaber": 1380000.0,
-        "SaldoNeto": 1380000.0,
+        "TotalDebe": 1380000.0,
+        "TotalHaber": 0.0,
+        "SaldoNeto": -1380000.0,
         "MesAbreviado": null
     },
     {
@@ -18133,9 +18150,9 @@
         "NombreCuenta": "CONSUMOS DE AGUAS",
         "NormaIFRS": "S",
         "NormaTrib": "S",
-        "TotalDebe": 0.0,
+        "TotalDebe": 125074.0,
         "TotalHaber": 456281.0,
-        "SaldoNeto": 456281.0,
+        "SaldoNeto": 331207.0,
         "MesAbreviado": null
     },
     {
@@ -18588,6 +18605,23 @@
         "CentroCosto": "Administracion EWV",
         "Categoria": "gasto_adm_ventas",
         "Subitem": "sin_subitem",
+        "CodigoCuenta": "5-3-01-03-001",
+        "NombreCuenta": "CORRECCION MONETARIA ACTIVOS",
+        "NormaIFRS": "S",
+        "NormaTrib": "S",
+        "TotalDebe": 0.0,
+        "TotalHaber": 98370.0,
+        "SaldoNeto": 98370.0,
+        "MesAbreviado": null
+    },
+    {
+        "Empresa": "WCORP1",
+        "Anio": "2026",
+        "Mes": "11",
+        "CodigoCentroCosto": "300",
+        "CentroCosto": "Administracion EWV",
+        "Categoria": "gasto_adm_ventas",
+        "Subitem": "sin_subitem",
         "CodigoCuenta": "5-3-01-03-006",
         "NombreCuenta": "CORRECCION EN UF",
         "NormaIFRS": "S",
@@ -18881,9 +18915,9 @@
         "NombreCuenta": "IVA CREDITO FISCAL",
         "NormaIFRS": "S",
         "NormaTrib": "S",
-        "TotalDebe": 2682271.0,
+        "TotalDebe": 2825197.0,
         "TotalHaber": 38950.0,
-        "SaldoNeto": -2643321.0,
+        "SaldoNeto": -2786247.0,
         "MesAbreviado": null
     },
     {
@@ -18915,9 +18949,9 @@
         "NombreCuenta": "PROVEEDORES 2                                               ",
         "NormaIFRS": "S",
         "NormaTrib": "S",
-        "TotalDebe": 42866521.0,
-        "TotalHaber": 27299496.0,
-        "SaldoNeto": -15567025.0,
+        "TotalDebe": 43761687.0,
+        "TotalHaber": 29089828.0,
+        "SaldoNeto": -14671859.0,
         "MesAbreviado": null
     },
     {
@@ -19054,6 +19088,23 @@
         "TotalDebe": 1805042.0,
         "TotalHaber": 0.0,
         "SaldoNeto": -1805042.0,
+        "MesAbreviado": null
+    },
+    {
+        "Empresa": "WCORP1",
+        "Anio": "2026",
+        "Mes": "12",
+        "CodigoCentroCosto": "100",
+        "CentroCosto": "LOS MAITENES",
+        "Categoria": "gasto_adm_ventas",
+        "Subitem": "mantencion",
+        "CodigoCuenta": "5-1-01-04-013",
+        "NombreCuenta": "MANTENCION ELECTRICA                                        ",
+        "NormaIFRS": "S",
+        "NormaTrib": "S",
+        "TotalDebe": 752240.0,
+        "TotalHaber": 0.0,
+        "SaldoNeto": -752240.0,
         "MesAbreviado": null
     },
     {
@@ -23398,6 +23449,23 @@
         "CodigoCentroCosto": "111",
         "CentroCosto": "DIEGO PORTALES 403",
         "Categoria": "gasto_adm_ventas",
+        "Subitem": "otros_gastos_de_administracion_y_ventas",
+        "CodigoCuenta": "5-2-01-03-006",
+        "NombreCuenta": "GASTOS GENERALES",
+        "NormaIFRS": "S",
+        "NormaTrib": "S",
+        "TotalDebe": 118859.0,
+        "TotalHaber": 0.0,
+        "SaldoNeto": -118859.0,
+        "MesAbreviado": null
+    },
+    {
+        "Empresa": "WCORP2",
+        "Anio": "2026",
+        "Mes": "11",
+        "CodigoCentroCosto": "111",
+        "CentroCosto": "DIEGO PORTALES 403",
+        "Categoria": "gasto_adm_ventas",
         "Subitem": "sin_subitem",
         "CodigoCuenta": "5-3-01-03-006",
         "NombreCuenta": "CORRECCION EN UF",
@@ -23746,23 +23814,6 @@
         "TotalDebe": 83556.0,
         "TotalHaber": 0.0,
         "SaldoNeto": -83556.0,
-        "MesAbreviado": null
-    },
-    {
-        "Empresa": "WCORP2",
-        "Anio": "2026",
-        "Mes": "11",
-        "CodigoCentroCosto": "300",
-        "CentroCosto": "Administracion EWV",
-        "Categoria": "gasto_adm_ventas",
-        "Subitem": "otros_gastos_de_administracion_y_ventas",
-        "CodigoCuenta": "5-2-01-03-006",
-        "NombreCuenta": "GASTOS GENERALES",
-        "NormaIFRS": "S",
-        "NormaTrib": "S",
-        "TotalDebe": 118859.0,
-        "TotalHaber": 0.0,
-        "SaldoNeto": -118859.0,
         "MesAbreviado": null
     },
     {
