@@ -26663,6 +26663,45 @@
         "SaldoNeto": 116546
     },
     {
+        "Empresa": "WCORP1",
+        "Anio": 2026,
+        "Mes": 12,
+        "CodigoCuenta": "5-2-01-03-006",
+        "CodigoCentroCosto": "302",
+        "Fecha": "1900-01-01",
+        "Doc": "N1/14",
+        "Entidad": "SERVICIOS DE MONTAJE DE ESTRUCTURAS Y CONSTRUCCIÓN ERR",
+        "Rut": "",
+        "Glosa": "N1/14 SERVICIOS DE MONTAJE DE ESTRUCTURAS Y CONSTRUCCIÓN ERR",
+        "SaldoNeto": 153981
+    },
+    {
+        "Empresa": "WCORP1",
+        "Anio": 2026,
+        "Mes": 12,
+        "CodigoCuenta": "5-1-01-03-003",
+        "CodigoCentroCosto": "001",
+        "Fecha": "1900-01-01",
+        "Doc": "F2/13141",
+        "Entidad": "SERVICIOS INTEGRALES DE MANTENCION LIMITADA",
+        "Rut": "",
+        "Glosa": "F2/13141 SERVICIOS INTEGRALES DE MANTENCION LIMITADA",
+        "SaldoNeto": -124464
+    },
+    {
+        "Empresa": "WCORP1",
+        "Anio": 2026,
+        "Mes": 11,
+        "CodigoCuenta": "4-1-01-01-013",
+        "CodigoCentroCosto": "300",
+        "Fecha": "2026-11-30",
+        "Doc": "",
+        "Entidad": "AJUSTE POR VARIACION DE INGRESO",
+        "Rut": "",
+        "Glosa": "AJUSTE POR VARIACION DE INGRESO",
+        "SaldoNeto": -1
+    },
+    {
         "Empresa": "WCORP2",
         "Anio": 2026,
         "Mes": 2,
