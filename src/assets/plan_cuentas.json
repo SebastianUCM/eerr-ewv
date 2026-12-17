@@ -2216,6 +2216,14 @@
         "Empresa": "WCORP1"
     },
     {
+        "CodigoCuenta": "1-2-01-07-002",
+        "NombreCuenta": "VEHICULO                                                    ",
+        "NivelCuenta": 5,
+        "LongitudCodigo": 13,
+        "TipoCuenta": "A",
+        "Empresa": "WCORP1"
+    },
+    {
         "CodigoCuenta": "1-2-01-08-000",
         "NombreCuenta": "ACTIVOS EN LEASING",
         "NivelCuenta": 4,

@@ -16688,9 +16688,9 @@
         "NombreCuenta": "CXC MUTUO CAFETERIA FRANCHESCA CARRASCO                     ",
         "NormaIFRS": "S",
         "NormaTrib": "S",
-        "TotalDebe": 30213529.0,
+        "TotalDebe": 30113938.0,
         "TotalHaber": 0.0,
-        "SaldoNeto": -30213529.0,
+        "SaldoNeto": -30113938.0,
         "MesAbreviado": null
     },
     {
@@ -17164,9 +17164,9 @@
         "NombreCuenta": "CUENTAS POR PAGAR/COBRAR CAFETERIA FRANCHESCA CARRASCO      ",
         "NormaIFRS": "S",
         "NormaTrib": "S",
-        "TotalDebe": 118550.0,
+        "TotalDebe": 218141.0,
         "TotalHaber": 25810300.0,
-        "SaldoNeto": 25691750.0,
+        "SaldoNeto": 25592159.0,
         "MesAbreviado": null
     },
     {
@@ -18593,8 +18593,8 @@
         "NormaIFRS": "S",
         "NormaTrib": "S",
         "TotalDebe": 0.0,
-        "TotalHaber": 407169.0,
-        "SaldoNeto": 407169.0,
+        "TotalHaber": 290623.0,
+        "SaldoNeto": 290623.0,
         "MesAbreviado": null
     },
     {
@@ -18694,9 +18694,9 @@
         "NombreCuenta": "MAYOR / MENOR VALOR DE INVERSIONES",
         "NormaIFRS": "S",
         "NormaTrib": "S",
-        "TotalDebe": 9144957.0,
+        "TotalDebe": 9527946.0,
         "TotalHaber": 1816831.0,
-        "SaldoNeto": -7328126.0,
+        "SaldoNeto": -7711115.0,
         "MesAbreviado": null
     },
     {
@@ -18780,8 +18780,8 @@
         "NormaIFRS": "S",
         "NormaTrib": "S",
         "TotalDebe": 117088178.0,
-        "TotalHaber": 58544089.0,
-        "SaldoNeto": -58544089.0,
+        "TotalHaber": 58927078.0,
+        "SaldoNeto": -58161100.0,
         "MesAbreviado": null
     },
     {
@@ -18821,6 +18821,23 @@
     {
         "Empresa": "WCORP1",
         "Anio": "2026",
+        "Mes": "11",
+        "CodigoCentroCosto": "302",
+        "CentroCosto": "CAFETERIA",
+        "Categoria": "gasto_adm_ventas",
+        "Subitem": "sin_subitem",
+        "CodigoCuenta": "5-3-01-03-006",
+        "NombreCuenta": "CORRECCION EN UF",
+        "NormaIFRS": "S",
+        "NormaTrib": "S",
+        "TotalDebe": 0.0,
+        "TotalHaber": 116546.0,
+        "SaldoNeto": 116546.0,
+        "MesAbreviado": null
+    },
+    {
+        "Empresa": "WCORP1",
+        "Anio": "2026",
         "Mes": "12",
         "CodigoCentroCosto": "000",
         "CentroCosto": "Sin Centro de Costo",
@@ -18848,8 +18865,8 @@
         "NormaIFRS": "S",
         "NormaTrib": "S",
         "TotalDebe": 0.0,
-        "TotalHaber": 43930296.0,
-        "SaldoNeto": 43930296.0,
+        "TotalHaber": 45825462.0,
+        "SaldoNeto": 45825462.0,
         "MesAbreviado": null
     },
     {
@@ -18894,6 +18911,23 @@
         "CentroCosto": "Sin Centro de Costo",
         "Categoria": "otros_resultados",
         "Subitem": "sin_subitem",
+        "CodigoCuenta": "1-2-01-07-002",
+        "NombreCuenta": "VEHICULO                                                    ",
+        "NormaIFRS": "S",
+        "NormaTrib": "S",
+        "TotalDebe": 1000000.0,
+        "TotalHaber": 0.0,
+        "SaldoNeto": -1000000.0,
+        "MesAbreviado": null
+    },
+    {
+        "Empresa": "WCORP1",
+        "Anio": "2026",
+        "Mes": "12",
+        "CodigoCentroCosto": "000",
+        "CentroCosto": "Sin Centro de Costo",
+        "Categoria": "otros_resultados",
+        "Subitem": "sin_subitem",
         "CodigoCuenta": "2-1-04-01-003",
         "NombreCuenta": "IMPUESTO 2° CATEGORIA",
         "NormaIFRS": "S",
@@ -18915,9 +18949,9 @@
         "NombreCuenta": "PROVEEDORES 2                                               ",
         "NormaIFRS": "S",
         "NormaTrib": "S",
-        "TotalDebe": 43827557.0,
-        "TotalHaber": 41206084.0,
-        "SaldoNeto": -2621473.0,
+        "TotalDebe": 45722723.0,
+        "TotalHaber": 42206084.0,
+        "SaldoNeto": -3516639.0,
         "MesAbreviado": null
     },
     {

@@ -24326,19 +24326,6 @@
         "Empresa": "WCORP1",
         "Anio": 2026,
         "Mes": 11,
-        "CodigoCuenta": "5-3-01-03-006",
-        "CodigoCentroCosto": "300",
-        "Fecha": "2026-11-19",
-        "Doc": "",
-        "Entidad": "CXC MUTUO CAFETERIA FRANCHESCA UF 726,689- DIFERENCIA UF CAPITAL",
-        "Rut": "",
-        "Glosa": "CXC MUTUO CAFETERIA FRANCHESCA UF 726,689- DIFERENCIA UF CAPITAL",
-        "SaldoNeto": 116546
-    },
-    {
-        "Empresa": "WCORP1",
-        "Anio": 2026,
-        "Mes": 11,
         "CodigoCuenta": "4-2-01-01-001",
         "CodigoCentroCosto": "300",
         "Fecha": "2026-11-02",
@@ -26648,6 +26635,32 @@
         "Rut": "",
         "Glosa": "H1/28/ ITALO GONZALO HUERTA BALLESTER - SERVICIOS DE DIC",
         "SaldoNeto": -589971
+    },
+    {
+        "Empresa": "WCORP1",
+        "Anio": 2026,
+        "Mes": 11,
+        "CodigoCuenta": "5-3-01-02-007",
+        "CodigoCentroCosto": "300",
+        "Fecha": "2026-11-30",
+        "Doc": "",
+        "Entidad": "AJUSTE POR VARIACION DE PRECIO",
+        "Rut": "",
+        "Glosa": "AJUSTE POR VARIACION DE PRECIO",
+        "SaldoNeto": -382989
+    },
+    {
+        "Empresa": "WCORP1",
+        "Anio": 2026,
+        "Mes": 11,
+        "CodigoCuenta": "5-3-01-03-006",
+        "CodigoCentroCosto": "302",
+        "Fecha": "2026-11-30",
+        "Doc": "",
+        "Entidad": "CXC CAFETERIA MUTUO UF 726 - DIFERENCIA UF CAPITAL",
+        "Rut": "",
+        "Glosa": "CXC CAFETERIA MUTUO UF 726 - DIFERENCIA UF CAPITAL",
+        "SaldoNeto": 116546
     },
     {
         "Empresa": "WCORP2",
