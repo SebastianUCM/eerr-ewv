@@ -530,6 +530,12 @@
               "nota": ""
             },
             {
+              "cuenta": "5-1-01-03-001",
+              "centro": "300",
+              "nombre_centro": "Administracion EWV",
+              "nota": "jardines y paisajismo; criterio contadora 21-12-2026"
+            },
+            {
               "cuenta": "5-1-01-07-005",
               "centro": "300",
               "nombre_centro": "Administracion EWV",
@@ -830,6 +836,12 @@
               "centro": "100",
               "nombre_centro": "LOS MAITENES",
               "nota": "gastos generales; criterio contadora 19-11-2026"
+            },
+            {
+              "cuenta": "5-2-01-03-006",
+              "centro": "010",
+              "nombre_centro": "RENCA",
+              "nota": "gastos generales; criterio contadora 21-12-2026"
             },
             {
               "cuenta": "5-1-01-04-011",
