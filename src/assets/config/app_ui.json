@@ -52,8 +52,16 @@
       "fuente": "Banco/CAJA \"Sociedad EWV\" de los informes previos, enero 2026 (Softland de WCORP no tiene este saldo; el histórico está en la base FIDELMIRA)"
     }
   },
+  "efectivoEquivalente": {
+    "empresas": [
+      { "codigo": "WCORP1", "etiqueta": "IWCORP 1" },
+      { "codigo": "WCORP2", "etiqueta": "IWCORP 2" }
+    ],
+    "prefijos": ["1-1-10-", "2-1-06-01-1", "2-1-06-01-2", "2-1-06-01-3", "1-1-20-"]
+  },
   "tabs": {
     "informe_eerr": { "enabled": true, "label": "Informe EERR" },
+    "efectivo_equivalente": { "enabled": true, "label": "Efectivo y equivalente" },
     "dash": { "enabled": false, "label": "Dashboard ejecutivo" },
     "eeff": { "enabled": false, "label": "EEFF acercamiento" },
     "eeff_excel": { "enabled": false, "label": "EEFF Excel proyección" },
