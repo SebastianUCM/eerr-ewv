@@ -26,6 +26,13 @@
         >
           Excel
         </button>
+        <button
+          type="button"
+          class="h-8 rounded-lg bg-indigo-600 px-3.5 text-xs font-semibold text-white shadow-sm hover:bg-indigo-700 dark:bg-indigo-500 dark:hover:bg-indigo-400"
+          @click="descargarPdf"
+        >
+          Descargar PDF
+        </button>
       </div>
     </header>
 
@@ -67,8 +74,7 @@
         </tbody>
       </table>
       <p class="fuente">
-        Fuente: Softland, saldo de cada cuenta (debe − haber) acumulado al cierre del mes.
-        <template v-if="arrastres.length"> {{ filtroAnio }} aún no tiene comprobante de apertura en {{ arrastres.join(" y ") }}: se arrastra el saldo del año anterior.</template>
+        {{ nota }}
       </p>
     </div>
   </div>
@@ -80,6 +86,7 @@ import * as XLSX from "xlsx";
 import datosRaw from "../assets/datos_vue.json";
 import appUi from "../assets/config/app_ui.json";
 import { calcularEfectivoEquivalente, periodosConDatos } from "../utils/efectivoEquivalente.js";
+import { descargarEfectivoPdf } from "../utils/efectivoPdf.js";
 
 const cfg = appUi.efectivoEquivalente;
 const MESES = ["Enero", "Febrero", "Marzo", "Abril", "Mayo", "Junio", "Julio", "Agosto", "Septiembre", "Octubre", "Noviembre", "Diciembre"];
@@ -95,11 +102,32 @@ const mesEnCurso = computed(() => periodo.value >= periodoHoy);
 
 const informe = computed(() => calcularEfectivoEquivalente(datosRaw, cfg, periodo.value));
 const arrastres = computed(() => informe.value.bloques.filter((b) => b.arrastraDesde).map((b) => b.etiqueta));
+const nota = computed(() => {
+  const base = "Fuente: Softland, saldo de cada cuenta (debe - haber) acumulado al cierre del mes.";
+  if (!arrastres.value.length) return base;
+  return `${base} ${filtroAnio.value} aún no tiene comprobante de apertura en ${arrastres.value.join(" y ")}: se arrastra el saldo del año anterior.`;
+});
 const tituloTotal = `TOTAL EFECTIVO Y EFECTIVO EQUIVALENTE ${cfg.empresas.map((e) => e.etiqueta).join(" Y ")}`;
 
 const fmt = new Intl.NumberFormat("es-CL", { maximumFractionDigits: 0, useGrouping: "always" });
 /** Formato contable del Excel: cero se muestra como guion. */
 const formatMonto = (v) => (v === 0 ? "-" : fmt.format(v));
+
+function descargarPdf() {
+  descargarEfectivoPdf({
+    titulo: "Efectivo y efectivo equivalente",
+    subtitulo: `Saldos al cierre de ${etiquetaPeriodo(periodo.value)}${mesEnCurso.value ? " (mes en curso: saldos parciales)" : ""}`,
+    nota: nota.value,
+    bloques: informe.value.bloques.map((b) => ({
+      filas: b.cuentas.length
+        ? b.cuentas.map((c) => [b.etiqueta, `${c.cuenta}  ${c.nombre}`, formatMonto(c.monto)])
+        : [[b.etiqueta, "Sin saldos en Softland para este período", ""]],
+      total: [`TOTAL EFECTIVO Y EFECTIVO EQUIVALENTE ${b.etiqueta}`, formatMonto(b.total)],
+    })),
+    total: [tituloTotal, formatMonto(informe.value.total)],
+    fileName: `efectivo_equivalente_${periodo.value}.pdf`,
+  });
+}
 
 function descargarExcel() {
   const FORMATO = '_ "$"* #,##0_ ;_ "$"* \\-#,##0_ ;_ "$"* "-"_ ;_ @_ ';
