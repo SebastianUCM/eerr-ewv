@@ -59,6 +59,82 @@
     ],
     "prefijos": ["1-1-10-", "2-1-06-01-1", "2-1-06-01-2", "2-1-06-01-3", "1-1-20-"]
   },
+  "informeGestion": {
+    "mejoras": {
+      "comparacion": true,
+      "explicacion": true,
+      "resultadoFinanciero": true,
+      "subtotalDisponible": true,
+      "desglose": true,
+      "evolucion": true
+    },
+    "resultadoFinanciero": [
+      { "label": "Ingresos financieros", "prefijos": ["4-2-"] },
+      { "label": "Gastos financieros", "prefijos": ["5-3-01-01-"] },
+      { "label": "Cambio de valor de inversiones", "prefijos": ["5-3-01-02-006", "5-3-01-02-007"] }
+    ],
+    "sociedades": "WCorp 1 y WCorp 2",
+    "etiquetas": { "WCORP1": "W1", "WCORP2": "W2" },
+    "propiedades": {
+      "001": "Strip Center Unimarc",
+      "050": "Supermercado El Trébol",
+      "080": "Proyecto Chacabuco",
+      "003": "Talagante",
+      "010": "Renca",
+      "029": "Alvi Talca",
+      "039": "Dinamity Gimnasio Linares",
+      "112": "Malbec 115",
+      "113": "Malbec 203",
+      "114": "Malbec 607",
+      "111": "Diego Portales",
+      "000": "Otros ajustes",
+      "300": "Otros ajustes",
+      "301": "Otros ajustes"
+    },
+    "conceptos": {
+      "consumos": "Consumos",
+      "servicios_activos": "Servicios activos",
+      "servicios_comunes": "Servicios comunes",
+      "servicio_mantencion": "Mantención",
+      "servicio_habilitacion": "Habilitación",
+      "servicio_seguridad": "Seguridad",
+      "remuneraciones_eric": "Remuneraciones Eric Waghorn",
+      "remuneraciones_admin": "Remuneraciones administración",
+      "cuentas_servicios": "Cuentas servicios",
+      "patentes_comerciales": "Patentes comerciales",
+      "contribuciones": "Contribuciones",
+      "sobretasa": "Sobretasa",
+      "gastos_administracion": "Gastos administración",
+      "gastos_activos": "Gastos activos",
+      "seguros": "Seguros",
+      "cuenta_luz_maitenes": "Luz Los Maitenes",
+      "gastos_abogados_division": "Gastos abogados división"
+    },
+    "gruposPosicion": [
+      { "label": "Bancos y caja", "prefijos": ["1-1-10-"], "disponible": true },
+      { "label": "Inversiones financieras", "prefijos": ["1-1-20-"], "disponible": true },
+      { "label": "Cuentas entre relacionadas", "prefijos": ["2-1-06-01-"] }
+    ],
+    "cuentas": {
+      "CAJA CHICA LINARES": "Caja chica Linares",
+      "BANCO DE CHILE 2162683210": "Banco de Chile",
+      "ACCIONES CFINRENTAS BANCO SANTANDER": "Acciones CFINRENTAS Banco Santander",
+      "FONDOS MUTUOS BCI PESOS": "Fondos mutuos BCI Pesos",
+      "INVERSIONES FI BTG PACTUAL RENTAS EN PESOS": "FI BTG Pactual Rentas en Pesos",
+      "FONDO MUTUO BTG MONEY MARKET PESOS": "Fondo Mutuo BTG Money Market",
+      "INVERSIONES LARRAIN VIAL SA CORREDORA DE BOLSA": "LarrainVial Corredora de Bolsa",
+      "FI FALCOM CHILEAN FIXED INCOME - INV LARRAIN": "FI Falcom Chilean Fixed Income",
+      "FI MBI DEUDA - INV LARRAIN": "FI MBI Deuda",
+      "FI BTG PACTUAL DEUDA - INV LARRAIN": "FI BTG Pactual Deuda",
+      "CUENTAS POR COBRAR POR VENTA DE INVERSIONES": "Cuentas por cobrar por venta de inversiones",
+      "FI MONEDA RENTA CLP - INV LARRAIN": "FI Moneda Renta CLP",
+      "CUENTAS POR PAGAR/COBRAR INVERSIONES SANTA FIDELMIRA LIMITAD": "Inversiones Santa Fidelmira Ltda.",
+      "CUENTAS POR PAGAR/COBRAR INVER NUEVA SANTA FIDELMIRA LIMITAD": "Nueva Santa Fidelmira Ltda.",
+      "CUENTAS POR PAGAR/COBRAR CAFETERIA FRANCHESCA CARRASCO": "Cafetería Franchesca Carrasco",
+      "CUENTA POR PAGAR/COBRAR CORP 1": "Cuentas entre W1 y W2",
+      "CUENTA POR PAGAR/COBRAR CORP 2": "Cuentas entre W1 y W2"
+    }
+  },
   "tabs": {
     "informe_eerr": { "enabled": true, "label": "Informe EERR" },
     "efectivo_equivalente": { "enabled": true, "label": "Efectivo y equivalente" },
